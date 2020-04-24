@@ -16,7 +16,7 @@
 
 ```json
 {
-    "username": "xxx" // 用户名
+    "username": "xxx", // 用户名
     "password": "xxx" // 密码
 }
 ```
@@ -45,8 +45,8 @@
 
 ```json
 {
-    "username": "xxx" // 用户名
-    "password": "xxx" // 密码
+    "username": "xxx", /* 用户名 */
+    "password": "xxx", /* 密码 */
     "email": "xxx" // 邮箱(必须发送但可以为空)
 }
 ```
