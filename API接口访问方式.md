@@ -41,10 +41,10 @@
 
 例如登陆的返回就可能是：
 
-```json
+```js
 {
 	"code": 41,
-	"msg": "Username or password wrong, authenticate failed."
+	"msg": "Username or password wrong, authenticate failed.""
 }
 ```
 
