@@ -43,8 +43,8 @@
 
 ```json
 {
-	'code': 41,
-	'msg': 'Username or password wrong, authenticate failed.'
+	"code": 41,
+	"msg": "Username or password wrong, authenticate failed."
 }
 ```
 
